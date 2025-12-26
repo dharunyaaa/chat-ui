@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Luxe | Dharani & Madhu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        /* Custom Mesh Background */
+        .mesh-bg {
+            background-color: #fff0f3;
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(343,100%,76%,0.3) 0, transparent 50%), 
+                radial-gradient(at 50% 0%, hsla(225,100%,77%,0.2) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, hsla(339,100%,85%,0.3) 0, transparent 50%);
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="mesh-bg h-screen flex items-center justify-center p-4 md:p-8 font-sans overflow-hidden">
+
+    <div class="w-full max-w-6xl h-full flex rounded-[32px] overflow-hidden shadow-[0_22px_70px_4px_rgba(255,182,193,0.4)] glass-effect">
+        
+        <aside class="w-20 md:w-80 border-r border-white/40 flex flex-col bg-white/30">
+            <div class="p-6">
+                <h1 class="text-2xl font-black bg-gradient-to-r from-pink-500 to-violet-500 bg-clip-text text-transparent hidden md:block tracking-tighter italic">WhatsApp</h1>
+                <div class="md:hidden flex justify-center"><i class="ri-whatsapp-fill text-pink-500 text-3xl"></i></div>
+            </div>
+
+            <div class="flex-1 px-4 space-y-2">
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/60 shadow-sm border border-white/50 cursor-pointer transition-all duration-300 transform hover:scale-[1.02]">
+                    <div class="relative">
+                        <img src="https://i.pravatar.cc/150?u=dharani" class="w-12 h-12 rounded-2xl rotate-3 shadow-md">
+                        <span class="absolute -bottom-1 -right-1 w-4 h-4 bg-green-400 border-2 border-white rounded-full"></span>
+                    </div>
+                    <div class="hidden md:block">
+                        <h4 class="font-bold text-slate-800">Dharani</h4>
+                        <p class="text-[10px] text-pink-500 font-bold uppercase tracking-widest">Typing...</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="flex-1 flex flex-col relative">
+            
+            <header class="h-20 px-8 flex items-center justify-between border-b border-white/40">
+                <div class="flex items-center gap-4">
+                    <img src="https://i.pravatar.cc/150?u=dharani" class="w-10 h-10 rounded-xl shadow-lg">
+                    <div>
+                        <h2 class="font-extrabold text-slate-800 text-lg">Dharani</h2>
+                        <span class="text-[10px] px-2 py-0.5 bg-green-100 text-green-600 rounded-full font-bold">ONLINE</span>
+                    </div>
+                </div>
+                <div class="flex gap-3">
+                    <button class="w-10 h-10 flex items-center justify-center rounded-xl bg-white/50 text-pink-500 hover:bg-pink-500 hover:text-white transition-all"><i class="ri-vidicon-line"></i></button>
+                    <button class="w-10 h-10 flex items-center justify-center rounded-xl bg-white/50 text-pink-500 hover:bg-pink-500 hover:text-white transition-all"><i class="ri-phone-line"></i></button>
+                </div>
+            </header>
+
+            <div class="flex-1 overflow-y-auto p-8 space-y-8">
+                
+                <div class="flex items-start gap-4">
+                    <div class="bg-white/80 p-5 rounded-[24px] rounded-tl-none shadow-sm border border-white max-w-md">
+                        <p class="text-slate-700 leading-relaxed text-sm">Hey <span class="font-bold text-pink-500">Madhu!</span> Is the new interface ready? I can't wait to see the catchy colors! ✨</p>
+                        <time class="text-[9px] text-slate-400 mt-3 font-bold block">12:45 PM</time>
+                    </div>
+                </div>
+
+                <div class="flex flex-row-reverse items-start gap-4">
+                    <div class="bg-gradient-to-br from-[#FF416C] to-[#FF4B2B] p-6 rounded-[28px] rounded-br-none shadow-[0_10px_30px_rgba(255,65,108,0.4)] max-w-md transform transition-all hover:-rotate-1">
+                        <p class="text-white text-sm font-medium leading-relaxed">
+                            Check this out Dharani! 🚀 I've used a mesh gradient and glassmorphism. It feels super smooth and modern, doesn't it?
+                        </p>
+                        <div class="flex items-center justify-end gap-2 mt-3">
+                            <time class="text-[10px] text-white/70 font-bold">12:47 PM</time>
+                            <i class="ri-check-double-line text-white text-sm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <div class="bg-white/40 px-4 py-3 rounded-full flex items-center gap-1.5 border border-white/50">
+                        <div class="w-1.5 h-1.5 bg-pink-400 rounded-full animate-bounce"></div>
+                        <div class="w-1.5 h-1.5 bg-pink-500 rounded-full animate-bounce [animation-delay:0.2s]"></div>
+                        <div class="w-1.5 h-1.5 bg-pink-600 rounded-full animate-bounce [animation-delay:0.4s]"></div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="p-6">
+                <div class="bg-white/80 border border-white p-2 pl-6 rounded-3xl shadow-lg flex items-center gap-4">
+                    <i class="ri-emotion-line text-2xl text-pink-400"></i>
+                    <input type="text" placeholder="Type a message, Madhu..." class="flex-1 bg-transparent border-none focus:ring-0 text-sm placeholder-slate-400">
+                    <div class="flex items-center gap-2">
+                        <button class="w-10 h-10 text-slate-400 hover:text-pink-500 transition"><i class="ri-attachment-2"></i></button>
+                        <button class="bg-gradient-to-r from-pink-500 to-rose-500 text-white w-12 h-12 rounded-2xl flex items-center justify-center shadow-lg shadow-pink-200 hover:scale-110 transition-transform active:scale-95">
+                            <i class="ri-send-plane-2-fill text-xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+</body>
+</html>
